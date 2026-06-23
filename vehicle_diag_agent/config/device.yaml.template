@@ -1,0 +1,65 @@
+# Vehicle Diagnostic Agent Configuration Template
+# Copy this file to device.yaml and modify as needed
+
+# Server configuration
+server:
+  url: "192.168.1.100"           # Server IP address
+  port: 8080                      # Server port
+  device_id: "device_001"         # Unique device identifier
+  tls_enabled: true               # Enable TLS encryption
+  cert_file: "./certs/client.crt" # Client certificate file
+  key_file: "./certs/client.key"  # Client private key file
+
+# CAN bus configuration
+can:
+  interface: "can0"               # SocketCAN interface name
+  bitrate: 500000                 # Bitrate (500kbps)
+  request_id: 0x7E0               # Request CAN ID
+  response_id: 0x7E8              # Response CAN ID
+  timeout: 2.0                    # Request timeout (seconds)
+
+# DoIP (Diagnostics over IP) configuration
+doip:
+  ip_address: "192.168.1.100"     # ECU IP address
+  port: 13400                     # DoIP port (ISO 13400 standard)
+  protocol_version: 2             # DoIP protocol version
+  source_address: 0x0E00          # Client logical address
+  target_address: 0x00E0          # ECU logical address
+
+# Logging configuration
+logging:
+  level: "INFO"                   # Log level: DEBUG, INFO, WARN, ERROR
+  log_dir: "./logs"               # Log directory
+  max_file_size: 10485760         # Max log file size (10MB)
+  backup_count: 5                 # Number of backup files
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Heartbeat configuration
+heartbeat:
+  interval: 30                    # Heartbeat interval (seconds)
+  timeout_count: 3                # Timeout count before reconnect
+
+# State reporting configuration
+state:
+  report_interval: 60             # State report interval (seconds)
+  hardware_monitor_interval: 10   # Hardware monitor interval (seconds)
+
+# Task configuration
+task:
+  max_concurrent_tasks: 3         # Max concurrent tasks
+  task_timeout: 10                # Default task timeout (seconds)
+  queue_max_size: 100             # Task queue max size
+
+# Flash configuration
+flash:
+  block_size: 4096                # Flash block size (bytes)
+  progress_report_interval: 1     # Progress report interval (seconds)
+  retry_count: 3                  # Retry count for failed blocks
+  verify_checksum: true           # Verify checksum after flash
+
+# Alert configuration
+alert:
+  cpu_threshold: 90               # CPU usage threshold (%)
+  memory_threshold: 90            # Memory usage threshold (%)
+  disk_threshold: 90              # Disk usage threshold (%)
+  can_error_threshold: 100        # CAN error count threshold

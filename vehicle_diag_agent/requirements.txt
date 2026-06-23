@@ -1,0 +1,22 @@
+# Core dependencies
+pydantic>=2.0.0
+PyYAML>=6.0
+
+# CAN and UDS communication
+python-can>=4.5.0
+can-isotp>=1.7.0
+udsoncan==1.26.0
+doipclient==1.2.1
+
+# System monitoring
+psutil>=5.9.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+
+# Code quality
+flake8>=6.0.0
+black>=23.0.0
+mypy>=1.0.0

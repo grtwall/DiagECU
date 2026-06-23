@@ -1,0 +1,19 @@
+from _typeshed import Incomplete
+
+__all__ = ['CommunicationType']
+
+class CommunicationType:
+    class Subnet:
+        node: int
+        network: int
+        subnet: Incomplete
+        def __init__(self, subnet: int) -> None: ...
+        def value(self): ...
+    subnet: Subnet
+    normal_msg: bool
+    network_management_msg: bool
+    def __init__(self, subnet: Subnet | int, normal_msg: bool = False, network_management_msg: bool = False) -> None: ...
+    def get_byte_as_int(self) -> int: ...
+    def get_byte(self): ...
+    @classmethod
+    def from_byte(cls, val: int | bytes) -> CommunicationType: ...

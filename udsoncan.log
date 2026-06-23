@@ -1,0 +1,25 @@
+2026-06-17 14:46:13 [INFO] Connection: Connection opened
+2026-06-17 14:46:13 [INFO] Connection: Connection closed
+2026-06-17 14:53:50 [INFO] Connection: Connection opened
+2026-06-17 14:53:50 [INFO] UdsClient: ReadDataByIdentifier<0x22> - Reading data identifier : 0xf187 (VehicleManufacturerSparePartNumberDataIdentifier)
+2026-06-17 14:53:50 [DEBUG] Connection: Sending 3 bytes : [22f187]
+2026-06-17 14:53:51 [DEBUG] Connection: No data received: [TimeoutException] - Did not receive IsoTP frame from the Transport layer in time (timeout=1 sec) 
+2026-06-17 14:53:51 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:51 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:51 [INFO] UdsClient: ReadDataByIdentifier<0x22> - Reading data identifier : 0xf180 (BootSoftwareIdentificationDataIdentifier)
+2026-06-17 14:53:51 [DEBUG] Connection: Sending 3 bytes : [22f180]
+2026-06-17 14:53:52 [DEBUG] Connection: No data received: [TimeoutException] - Did not receive IsoTP frame from the Transport layer in time (timeout=1 sec) 
+2026-06-17 14:53:52 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:52 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:52 [INFO] UdsClient: ReadDTCInformation<0x19> - Sending request with subfunction "reportDTCByStatusMask" (0x02).
+2026-06-17 14:53:52 [DEBUG] Connection: Sending 3 bytes : [1902ff]
+2026-06-17 14:53:53 [DEBUG] Connection: No data received: [TimeoutException] - Did not receive IsoTP frame from the Transport layer in time (timeout=1 sec) 
+2026-06-17 14:53:53 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:53 [INFO] UdsClient: ClearDiagnosticInformation<0x14> - Clearing DTCs matching group mask : 0x0000ff
+2026-06-17 14:53:53 [DEBUG] Connection: Sending 4 bytes : [140000ff]
+2026-06-17 14:53:54 [DEBUG] Connection: No data received: [TimeoutException] - Did not receive IsoTP frame from the Transport layer in time (timeout=1 sec) 
+2026-06-17 14:53:54 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)
+2026-06-17 14:53:55 [INFO] UdsClient: DiagnosticSessionControl<0x10> - Switching session to extendedDiagnosticSession (0x03)
+2026-06-17 14:53:55 [DEBUG] Connection: Sending 2 bytes : [1003]
+2026-06-17 14:53:56 [DEBUG] Connection: No data received: [TimeoutException] - Did not receive IsoTP frame from the Transport layer in time (timeout=1 sec) 
+2026-06-17 14:53:56 [ERROR] UdsClient: [TimeoutException] : Did not receive response in time. P2 timeout time has expired (timeout=1.000 sec)

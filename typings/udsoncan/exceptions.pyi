@@ -1,0 +1,26 @@
+from typing import Any
+from udsoncan.Response import Response
+
+__all__ = ['TimeoutException', 'NegativeResponseException', 'InvalidResponseException', 'UnexpectedResponseException', 'ConfigError']
+
+class TimeoutException(Exception):
+    def __init__(self, *args, **kwargs) -> None: ...
+
+class NegativeResponseException(Exception):
+    response: Response
+    def __init__(self, response: Response, *args, **kwargs) -> None: ...
+    def make_msg(self, response: Response): ...
+
+class InvalidResponseException(Exception):
+    response: Response
+    def __init__(self, response, *args, **kwargs) -> None: ...
+    def make_msg(self, response: Response): ...
+
+class UnexpectedResponseException(Exception):
+    response: Response
+    def __init__(self, response: Response, details: str = '<No details given>', *args, **kwargs) -> None: ...
+    def make_msg(self, response: Response, details: str): ...
+
+class ConfigError(Exception):
+    key: Any
+    def __init__(self, key: Any, msg: str = '<No details given>', *args, **kwargs) -> None: ...
